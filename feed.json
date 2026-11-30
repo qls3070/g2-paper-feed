@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "title": "오늘의 논문 · 광촉매/PEC/전기화학 유기물 전환",
+  "updated": "2026-12-01",
+  "field": "광촉매 · PEC 유기물 전환 · 전기화학 valorization",
+  "journals": ["Nature", "Science", "Nature Catalysis", "Nature Energy", "Nature Sustainability", "Nature Chemistry", "Nature Synthesis", "Nature Chemical Engineering", "Joule", "Chem"],
+  "days": [
+    {
+      "date": "2026-12-01",
+      "note": "첫 호: 11월에 나온 논문 중 분야와 가까운 4편을 골랐어요. 이번 달에는 PEC 유기물 산화를 직접 다룬 NCS급 논문은 없었고, 인접 주제(전기합성·광촉매 시트·OER 재구성·플라스틱 업사이클링)를 담았어요.",
+      "items": [
+        {
+          "journal": "Nature Catalysis",
+          "date": "2026-11-24",
+          "title": "Chiral cobalt-catalysed electrochemical enantioselective C–P coupling via phosphinoyl radicals",
+          "title_ko": "키랄 코발트 촉매를 이용한 전기화학적 비대칭 C–P 결합 형성",
+          "authors": "Hongyi Wang … Chang Guo (USTC·난징대)",
+          "doi": "10.1038/s41929-026-01643-3",
+          "relevance": "전기화학 유기 합성",
+          "summary": [
+            "포스피노일 라디칼은 수명이 짧아 입체 선택적으로 쓰기 어려운 중간체예요. 저자들은 양극 산화와 루이스산 촉매를 결합해 이 라디칼을 만들고 곧바로 비대칭 C–P 결합으로 연결했어요.",
+            "키랄 코발트 촉매가 산과 짝지어진 전자 이동으로 라디칼 생성을 매개하는 동시에, 좁은 키랄 공간을 만들어 입체 선택성을 조절해요. 온화한 조건의 분자간 반응으로 다양한 P(V) 입체중심 화합물을 얻었고, 거울상 초과율은 최대 99% ee예요.",
+            "전기화학 분석, 라디칼 시계 실험, DFT 계산으로 반응 경로와 입체 제어의 기원을 뒷받침했어요. 초록에는 수율 수치가 나와 있지 않아요."
+          ],
+          "why": "산화제 없이 양극 전자로 라디칼을 만들고 금속 촉매로 선택성을 잡는 설계예요. PEC 광양극에서 생긴 정공으로 유기물을 선택 산화하는 전략에 그대로 참고할 만한 구조예요."
+        },
+        {
+          "journal": "Nature Energy",
+          "date": "2026-11-11",
+          "title": "An organic semiconductor-based photocatalyst sheet for overall solar-driven water splitting",
+          "title_ko": "유기 반도체 기반 광촉매 시트로 태양광 완전 물분해",
+          "authors": "Nicolas J. Diercks … Kevin Sivula (EPFL · UNIST 공저)",
+          "doi": "10.1038/s41560-026-02160-0",
+          "relevance": "광촉매 · PEC 소자 구조",
+          "summary": [
+            "기존 광촉매 시트는 무기 반도체 나노입자와 확장하기 어려운 공정에 의존했어요. 이 연구는 용액 공정 유기 반도체로 시트를 만들고, 빛 흡수층 아래의 전하 추출층을 바꿔 역할을 정했어요.",
+            "같은 벌크 이종접합 흡수층이 아래 접촉층에 따라 수소 발생(광음극) 또는 산소 발생(광양극)을 하게 되어, 두 반쪽 전지의 광전류가 잘 맞아요. 미세 패턴 하부층으로 두 반응을 한 기판 위에 합쳤어요.",
+            "외부 전압 없이 모의 태양광에서 완전 물분해가 됐고, 2시간 동안 수소 1.3 µmol h⁻¹ cm⁻²를 안정적으로 냈어요. 태양광-수소 효율(STH)은 0.1%예요."
+          ],
+          "why": "효율은 아직 낮지만, 하부 접촉층만 바꿔 같은 흡수체를 광양극으로 쓰는 개념은 유기물 산화용 광양극을 대면적·저비용으로 만드는 데 연결될 수 있어요."
+        },
+        {
+          "journal": "Nature Catalysis",
+          "date": "2026-11-18",
+          "title": "Visualizing surface restructuring and chemical state transitions in Co(OH)2 electrocatalysts during the oxygen evolution reaction",
+          "title_ko": "산소 발생 반응 중 Co(OH)₂ 전기촉매의 표면 재구성과 화학 상태 변화 관찰",
+          "authors": "Fengli Yang … See Wee Chee, Beatriz Roldán Cuenya (프리츠하버 연구소 등)",
+          "doi": "10.1038/s41929-026-01636-2",
+          "relevance": "양극 조촉매 · 작동 중 재구성",
+          "summary": [
+            "OER 중에는 촉매 표면의 재구성과 화학 상태 변화가 동시에 일어나 활성의 원인을 가리기 어려워요. 저자들은 원자힘·전자·X선 현미경을 같은 시료에 연계해 반응 중 변화를 추적했어요.",
+            "β-Co(OH)₂ 나노판은 재구성되고, 녹아 나온 Co가 탄소 지지체 위에 Co 산화물 나노입자로 다시 붙었어요. 전해질에 Fe를 조금 넣으면 더 활성이 높은 이원 금속 표면이 생기고, Co 용출과 재증착 입자 밀도가 줄었어요.",
+            "결론적으로 전구 촉매의 용해와 재증착이 함께 활성점을 만들 수 있고, 전해질 조성의 작은 차이로 형태와 반응성이 달라져요. 초록에 정량 수치는 없어요."
+          ],
+          "why": "PEC 광양극의 CoOx·NiFeOx 조촉매도 작동 중 같은 용해·재증착을 겪어요. 유기물 산화 선택성이나 안정성이 전해질 속 미량 Fe에 따라 달라질 수 있다는 점을 실험 설계에 반영할 만해요."
+        },
+        {
+          "journal": "Nature Catalysis",
+          "date": "2026-11-09",
+          "title": "Ru/rutile-TiO2 catalysts with coverage-independent particle size and shape enable isolation of particle density effects in polyolefin hydrogenolysis",
+          "title_ko": "입자 크기·모양이 일정한 Ru/루틸-TiO₂로 폴리올레핀 수소화분해에서 입자 밀도 효과 분리",
+          "authors": "Linxiao Chen … János Szanyi (PNNL 등)",
+          "doi": "10.1038/s41929-026-01627-3",
+          "relevance": "플라스틱 업사이클링",
+          "summary": [
+            "초록이 공개 데이터베이스에 아직 없어, 같은 그룹이 공개한 원고 내용을 바탕으로 정리했어요.",
+            "지지체 위 금속 입자의 모양은 입자가 지지체 표면을 얼마나 적시는지에 따라 정해지고, 이 모양이 촉매 반응성을 좌우해요. 아나타제 TiO₂ 위 Ru는 담지량과 무관하게 3차원 입자로 남지만, 루틸에서는 모양이 달라져요.",
+            "지름이 비슷해도 모양 차이 때문에 폴리올레핀 수소화분해 반응성이 크게 달랐어요. 루틸 TiO₂에서 크기·모양을 고정한 채 입자 밀도만 바꿔, 밀도 자체의 효과를 따로 떼어 볼 수 있게 했어요."
+          ],
+          "why": "열촉매 연구이지만 폐플라스틱 전환에서 '입자 밀도'라는 변수를 분리한 방법론은, 광촉매 플라스틱 개질에서 조촉매 담지량 효과를 해석할 때 참고가 돼요."
+        }
+      ]
+    }
+  ]
+}
