@@ -1,10 +1,26 @@
 {
   "version": 1,
   "title": "오늘의 논문 · 광촉매/PEC/전기화학 유기물 전환",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "field": "광촉매 · PEC 유기물 전환 · 전기화학 valorization",
-  "journals": ["Nature", "Science", "Nature Catalysis", "Nature Energy", "Nature Sustainability", "Nature Chemistry", "Nature Synthesis", "Nature Chemical Engineering", "Joule", "Chem"],
+  "journals": [
+    "Nature",
+    "Science",
+    "Nature Catalysis",
+    "Nature Energy",
+    "Nature Sustainability",
+    "Nature Chemistry",
+    "Nature Synthesis",
+    "Nature Chemical Engineering",
+    "Joule",
+    "Chem"
+  ],
   "days": [
+    {
+      "date": "2026-12-02",
+      "note": "오늘은 논문 검색 서버(Crossref·OpenAlex)에 접속하지 못해 새 논문을 확인하지 못했어요. 다음 업데이트에서 이 기간을 다시 확인할게요.",
+      "items": []
+    },
     {
       "date": "2026-12-01",
       "note": "첫 호: 11월에 나온 논문 중 분야와 가까운 4편을 골랐어요. 이번 달에는 PEC 유기물 산화를 직접 다룬 NCS급 논문은 없었고, 인접 주제(전기합성·광촉매 시트·OER 재구성·플라스틱 업사이클링)를 담았어요.",
