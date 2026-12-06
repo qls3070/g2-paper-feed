@@ -1,7 +1,7 @@
 {
   "version": 1,
   "title": "오늘의 논문 · 광촉매/PEC/전기화학 유기물 전환",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "field": "광촉매 · PEC 유기물 전환 · 전기화학 valorization",
   "journals": [
     "Nature",
@@ -16,6 +16,42 @@
     "Chem"
   ],
   "days": [
+    {
+      "date": "2026-12-07",
+      "note": "서버 접속이 복구되어 11월 30일 이후 논문을 다시 확인했고 관련 논문 2편을 찾았어요(둘 다 초록 미제공). Joule은 요청 제한으로 확인하지 못했어요.",
+      "items": [
+        {
+          "journal": "Nature Chemical Engineering",
+          "date": "2026-12-04",
+          "title": "Reaction engineering enables a constant-voltage alternative to rapid alternating polarity in organic electrosynthesis",
+          "title_ko": "반응공학으로 구현한, 유기 전기합성의 고속 교번 극성(rAP)을 대체하는 정전압 방식",
+          "authors": "Megan K. Kelly … Marcel Schreier (University of Wisconsin–Madison)",
+          "doi": "10.1038/s44286-026-00479-9",
+          "relevance": "전기화학 유기 합성",
+          "summary": [
+            "고속 교번 극성(rAP)은 전극 극성을 빠르게 바꿔 유기 전기합성의 선택성을 높이는 기법이지만, 전원 장치가 복잡하고 규모를 키우기 어려워요. 이 논문은 같은 효과를 일정한 전압만으로 얻는 방법을 다뤄요.",
+            "제목에 따르면 저자들은 반응공학적 설계로 rAP를 대체할 수 있는 정전압 운전 방식을 제시해요. Stahl 그룹(합성)과 Schreier 그룹(전기화학 공학)이 함께 진행한 연구예요.",
+            "OpenAlex에 초록이 없고 공개 프리프린트도 찾지 못해, 구체적인 반응이나 수치 결과는 확인하지 못했어요. 원문 확인이 필요해요."
+          ],
+          "why": "전기화학 산화·환원 반응의 선택성을 장치 설계로 제어하는 접근이라, 바이오매스·알코올 전기 산화 공정의 스케일업 전략에 참고가 돼요."
+        },
+        {
+          "journal": "Nature Catalysis",
+          "date": "2026-12-04",
+          "title": "Stable acidic CO2 electrolysis to multi-carbon products enabled by radical buffering",
+          "title_ko": "라디칼 완충으로 구현한 산성 CO₂ 전해의 안정적 다탄소 생성물 전환",
+          "authors": "Jieyuan Liu … David A. Sinton (University of Toronto, Queen's University)",
+          "doi": "10.1038/s41929-026-01652-2",
+          "relevance": "전기화학 CO₂ 전환(인접 분야)",
+          "summary": [
+            "산성 전해질에서 CO₂를 전해하면 탄산염 손실은 줄지만, 다탄소(C₂+) 생성물로 오래 안정하게 전환하기가 어려워요.",
+            "제목에 따르면 저자들은 '라디칼 완충(radical buffering)'이라는 개념으로 이 안정성 문제를 해결했어요. 토론토대 Sinton·Sargent 그룹의 연구예요.",
+            "OpenAlex에 초록이 없고 공개 원고도 찾지 못해, 구체적인 메커니즘이나 수치(선택도, 운전 시간 등)는 확인하지 못했어요."
+          ],
+          "why": "핵심 분야는 아니지만, 전극 계면의 라디칼 중간체를 제어해 안정성을 확보하는 전략은 유기물 전기 산화 전극의 열화 문제에도 응용할 수 있어요."
+        }
+      ]
+    },
     {
       "date": "2026-12-06",
       "note": "닷새째 논문 검색 서버(Crossref·OpenAlex)에 접속이 막혀 새 논문을 확인하지 못했어요. 접속이 복구되면 12월 1일부터 다시 확인할게요.",
